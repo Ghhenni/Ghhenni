@@ -17,44 +17,9 @@
 
 <h2 align="center">♡ My Tech Stack ♡</h2>
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-<h3>🌸 Frontend & Mobile</h3>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,flutter,dart&theme=light" />
-
-</td>
-<td width="50%" align="center">
-
-<h3>🪻 Backend Development</h3>
-
-<img src="https://skillicons.dev/icons?i=python,django,c,ts&theme=light" />
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-<h3>🩷 Databases</h3>
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=light" />
-
-<br/><br/>
-<sub>Oracle SQL</sub>
-
-</td>
-<td width="50%" align="center">
-
-<h3>☁️ Tools & DevOps</h3>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=light" />
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,dart,flutter,html,css,js,ts,django,postgres,mysql,git,docker,linux&perline=7" />
+</p>
 
 ---
 
