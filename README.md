@@ -69,19 +69,3 @@
 </p>
 
 ---
-
-<h2 align="center">💌 Let's Connect</h2>
-
-<p align="center">
-  <a href="https://github.com/TON-USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-D8BFD8?style=for-the-badge&logo=github&logoColor=333333"/>
-  </a>
-  <a href="TON-LINKEDIN-URL">
-    <img src="https://img.shields.io/badge/LinkedIn-E6C6DD?style=for-the-badge&logo=linkedin&logoColor=333333"/>
-  </a>
-</p>
-
-<p align="center">
-  <sub>Made with ♡ and lots of coffee</sub>
-</p>
-
