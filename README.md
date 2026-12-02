@@ -23,12 +23,21 @@
 
 ---
 
-<h2 align="center">🌷 Currently Exploring</h2>
+- 🎨 **Frontend & Mobile**
+  - `HTML5` · `CSS3` · `JavaScript` · `Flutter` · `Dart`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs&theme=light" />
-</p>
+- ⚙️ **Backend & Programming**
+  - `Python` · `Django` · `Django Ninja` · `C` · `TypeScript`
 
+- 🗄️ **Databases**
+  - `PostgreSQL` · `MySQL` · `Oracle SQL`
+
+- ☁️ **Tools & DevOps**
+  - `Git` · `GitHub` · `Docker` · `Linux (Ubuntu)`
+
+- 🌱 **Currently Learning**
+  - `TypeScript` · `Node.js` · `NestJS`
+    
 <p align="center">
   <i>Every day is a new opportunity to learn something new ♡</i>
 </p>
